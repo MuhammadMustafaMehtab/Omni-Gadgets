@@ -1,0 +1,410 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+/* navbar start */
+
+.nav-img {
+    height: 40px;
+}
+
+.c-menu ul li a:hover {
+    color: #0466c8;
+}
+
+/* navbar end */
+/* hero start */
+.custom-hero {
+    background-image: url(../images/blue-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 80vh;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.c-text {
+    color: #f7f5f0;
+}
+
+.c-text h2 {
+    line-height: 1.4;
+}
+
+.hero-img img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* hero end */
+/* featured start */
+.c-card {
+    transition: 0.3s;
+    width: 100%;
+    max-width: 19rem;
+}
+
+.c-card:hover {
+    border: 1px solid #0466c8;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.c-card img {
+    height: 18rem;
+}
+
+.product-img-box {
+    overflow: hidden;
+}
+
+.c-card .product-img {
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.c-card:hover .product-img {
+    transform: scale(1.1);
+}
+
+.c-title {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.rating i {
+    font-size: 13px;
+}
+
+/* featured end */
+
+/* trust bar start */
+.t-card {
+    transition: all 0.3s ease;
+    padding: 20px 10px;
+    width: 100%;
+    max-width: 19rem;
+}
+
+.t-card:hover {
+    transform: translateY(-6px);
+    border: 1px solid #0466c8;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.t-icon {
+    transition: 0.3s;
+    padding-bottom: 8px;
+}
+
+.t-icon i {
+    font-size: 40px;
+    color: #0466c8;
+}
+
+.t-card:hover .t-icon {
+    transform: scale(1.1);
+}
+
+.t-title {
+    font-weight: bold;
+    font-size: 17px;
+    padding-bottom: 4px;
+}
+
+.t-para {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* trust bar end */
+/* feedback start */
+.f-card {
+    padding: 20px;
+    position: relative;
+    transition: 0.3s;
+    height: 100%;
+    border: 1px solid #0466c8;
+    width: 100%;
+    max-width: 19rem;
+}
+
+.f-card:hover {
+    transform: translateY(-4px);
+    border: 1px solid #0466c8;
+    box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.quote-icon {
+    font-size: 40px;
+    position: absolute;
+    color: #0466c8;
+    opacity: 0.2;
+    top: 20px;
+    right: 30px;
+}
+
+.r-text {
+    font-style: italic;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.user-img img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #0466c8;
+    padding: 2px;
+}
+
+.user-info h6 {
+    font-size: 16px;
+}
+
+/* feedback end */
+/* footer start */
+.footer-section {
+    background-color: #0B0D17;
+    color: #ffffff;
+    padding: 60px 0 20px 0;
+    font-family: Arial, sans-serif;
+}
+
+/* LOGO & TEXT */
+.footer-logo h3 {
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.footer-logo h3 span {
+    color: #0d6efd;
+}
+
+.footer-desc {
+    color: #a0a0a0;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* HEADINGS */
+.column-heading {
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    font-size: 15px;
+    display: inline-block;
+    padding-bottom: 5px;
+    border-left: 3px solid #0d6efd;
+    padding-left: 15px;
+}
+
+/* LINKS */
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links li a {
+    color: #a0a0a0;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.footer-links li a:hover {
+    color: #0d6efd;
+    transform: translateX(5px);
+}
+
+/* SOCIALS */
+.footer-socials a {
+    color: #a0a0a0;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.footer-socials a:hover {
+    color: #ffffff;
+}
+
+/* NEWSLETTER CUSTOM BOX */
+.newsletter-group {
+    display: flex;
+    margin-top: 15px;
+}
+
+.newsletter-group input {
+    background: transparent;
+    border: 1px solid #444;
+    color: #fff;
+    padding: 8px 12px;
+    width: 100%;
+    outline: none;
+}
+
+.newsletter-group button {
+    background: #0d6efd;
+    border: none;
+    color: #fff;
+    padding: 0 15px;
+    cursor: pointer;
+}
+
+/* BOTTOM BAR */
+.footer-bottom {
+    border-top: 1px solid #333;
+    margin-top: 40px;
+    padding-top: 20px;
+}
+
+.footer-bottom p {
+    color: #a0a0a0;
+    font-size: 13px;
+}
+
+.designer-link {
+    color: #0d6efd;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* footer end */
+/* mobile S */
+@media (max-width:320px) {
+    .c-text h2 {
+        font-size: 20px;
+    }
+
+    .c-text p {
+        font-size: 14px;
+    }
+
+    .c-text a {
+        font-size: 14px;
+    }
+
+    .featured h3 {
+        font-size: 18px;
+    }
+
+    .trust h3 {
+        font-size: 18px;
+    }
+
+    .products h3 {
+        font-size: 18px;
+    }
+
+    .feedback h3 {
+        font-size: 18px;
+    }
+}
+
+/* mobile M */
+@media (min-width: 321px) and (max-width: 375px) {
+    .c-text h2 {
+        font-size: 22px;
+    }
+
+    .c-text p {
+        font-size: 15px;
+    }
+
+    .c-text a {
+        font-size: 15px;
+    }
+
+    .featured h3 {
+        font-size: 20px;
+    }
+
+    .trust h3 {
+        font-size: 20px;
+    }
+
+    .products h3 {
+        font-size: 20px;
+    }
+
+    .feedback h3 {
+        font-size: 20px;
+    }
+}
+
+/* mobile L */
+@media (min-width: 380px) and (max-width: 576px) {
+    .c-text h2 {
+        font-size: 23px;
+    }
+
+    .c-text p {
+        font-size: 15px;
+    }
+
+    .c-text a {
+        font-size: 15px;
+    }
+
+    .featured h3 {
+        font-size: 22px;
+    }
+
+    .trust h3 {
+        font-size: 22px;
+    }
+
+    .products h3 {
+        font-size: 22px;
+    }
+
+    .feedback h3 {
+        font-size: 22px;
+    }
+}
+
+/* tablet */
+@media (min-width: 577px) and (max-width: 768px) {
+    .c-text h2 {
+        font-size: 24px;
+    }
+
+    .c-text p {
+        font-size: 16px;
+    }
+
+    .c-text a {
+        font-size: 16px;
+    }
+
+    .featured h3 {
+        font-size: 23px;
+    }
+
+    .trust h3 {
+        font-size: 23px;
+    }
+
+    .products h3 {
+        font-size: 23px;
+    }
+
+    .feedback h3 {
+        font-size: 23px;
+    }
+}
